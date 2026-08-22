@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="DemoWebShopAutomationSuite" verbose="1">
+
+        <listeners>
+            <listener class-name="utilities.ExtentReportListener"/>
+        </listeners>
+
+    <test name="LoginTest">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="SearchTest">
+        <classes>
+            <class name="tests.SearchTest"/>
+        </classes>
+    </test>
+    <test name="UpdateTest">
+        <classes>
+            <class name="tests.UpdateTest"/>
+        </classes>
+    </test>
+    <test name="WishlistTest">
+        <classes>
+            <class name="tests.WishlistTest"/>
+        </classes>
+    </test>
+<!--    <test name="RemoveTest">-->
+<!--        <classes>-->
+<!--            <class name="tests.RemoveTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test name="BookTest">
+        <classes>
+            <class name="tests.BookTest"/>
+        </classes>
+    </test>
+
+
+</suite>
